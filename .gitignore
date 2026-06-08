@@ -1,5 +1,3 @@
-.Rproj.user
-.Rhistory
-.RData
-.Ruserdata
-.positai
+data/raw_proteins/
+data/clean_proteins/*.pdb
+results/outputs/*.pdbqt
